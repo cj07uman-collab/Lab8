@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 /**
- * Write a description of class ConvertToBinary here.
+ * Takes a number from 0 to the max Integer allowed by java and converts it to binary.
  *
  * @author (Chris Umano)
  * @version (12/1/2026)
